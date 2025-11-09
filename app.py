@@ -4,7 +4,7 @@ import itertools
 import streamlit as st
 
 st.set_page_config(page_title="Buyer-Based Lottery Finder", layout="wide")
-st.title("🎯 Buyer-Based Lottery Combination Finder")
+st.title("🎯 6 number with shop")
 
 # ==========================================
 # 📂 Upload Excel
